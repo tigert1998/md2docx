@@ -70,14 +70,14 @@ image-caption:
 ordered-list:
   <<: *body
   numbering: "1. "
-  hanging-indent: "2em"
+  hanging-indent: "1em"
   first-line-indent: null
   indent-before-text: "2em"
   indent-before-text-increment: "2em"
 unordered-list:
   <<: *body
   numbering: "- "
-  hanging-indent: "2em"
+  hanging-indent: "1em"
   first-line-indent: null
   indent-before-text: "2em"
   indent-before-text-increment: "2em"
